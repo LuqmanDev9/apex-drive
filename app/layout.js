@@ -1,3 +1,4 @@
+
 import { Suspense } from "react";
 import { Inter, Bebas_Neue } from "next/font/google";
 import ScrollAnimations from "@/components/ScrollAnimations";
@@ -40,6 +41,12 @@ export const metadata = {
 
   authors: [{ name: "APEX DRIVE" }],
 
+  // Disable search engine indexing during development.
+  robots: {
+    index: false,
+    follow: false,
+  },
+
   openGraph: {
     title: "APEX DRIVE | Luxury Car Rental Dubai",
     description:
@@ -63,11 +70,6 @@ export const metadata = {
     description:
       "Discover our exclusive collection of luxury vehicles.",
     images: ["/og-image.webp"],
-  },
-
-  robots: {
-    index: true,
-    follow: true,
   },
 };
 
